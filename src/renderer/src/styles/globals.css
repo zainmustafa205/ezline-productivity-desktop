@@ -1,5 +1,5 @@
 /*
- * Global styles and theme tokens (Violet Focus) of the desktop windows.
+ * Global styles and theme tokens (Petrol Focus, 6 Dec 2026) of the desktop windows.
  * Source of truth: docs/design-theme.md. The token values are the same as in
  * the web app and the website. Hex values are the reference; they are written
  * here in OKLCH, the color format of Tailwind CSS v4.
@@ -14,74 +14,164 @@
 
 :root {
   /* Surfaces and text */
-  --background: oklch(0.9842 0.0034 247.858); /* #F8FAFC */
-  --foreground: oklch(0.2077 0.0398 265.755); /* #0F172A */
+  --background: oklch(0.9806 0.0021 197.122); /* #F7F9F9 */
+  --foreground: oklch(0.2182 0.0156 218.245); /* #121C1F */
   --card: oklch(1 0 0); /* #FFFFFF */
-  --card-foreground: oklch(0.2077 0.0398 265.755); /* #0F172A */
+  --card-foreground: oklch(0.2182 0.0156 218.245); /* #121C1F */
   --popover: oklch(1 0 0); /* #FFFFFF */
-  --popover-foreground: oklch(0.2077 0.0398 265.755); /* #0F172A */
+  --popover-foreground: oklch(0.2182 0.0156 218.245); /* #121C1F */
 
   /* Brand and actions */
-  --primary: oklch(0.4907 0.2412 292.581); /* #6D28D9 */
+  --primary: oklch(0.45 0.0771 224.283); /* #155E75 */
   --primary-foreground: oklch(1 0 0); /* #FFFFFF */
-  --primary-hover: oklch(0.432 0.2106 292.759); /* #5B21B6 */
-  --secondary: oklch(0.9683 0.0069 247.896); /* #F1F5F9 */
-  --secondary-foreground: oklch(0.2077 0.0398 265.755); /* #0F172A */
-  --accent: oklch(0.9433 0.0284 294.588); /* #EDE9FE */
-  --accent-foreground: oklch(0.432 0.2106 292.759); /* #5B21B6 */
-  --muted: oklch(0.9683 0.0069 247.896); /* #F1F5F9 */
-  --muted-foreground: oklch(0.5544 0.0407 257.417); /* #64748B */
+  --primary-hover: oklch(0.3815 0.065 223.218); /* #0E4A5C */
+  --secondary: oklch(0.9607 0.0055 211.039); /* #EEF3F4 */
+  --secondary-foreground: oklch(0.2182 0.0156 218.245); /* #121C1F */
+  --accent: oklch(0.9508 0.0124 215.824); /* #E6F1F4 */
+  --accent-foreground: oklch(0.3815 0.065 223.218); /* #0E4A5C */
+  --muted: oklch(0.9607 0.0055 211.039); /* #EEF3F4 */
+  --muted-foreground: oklch(0.5003 0.0226 212.661); /* #55676B */
 
   /* Lines and focus */
-  --border: oklch(0.9288 0.0126 255.508); /* #E2E8F0 */
-  --input: oklch(0.9288 0.0126 255.508); /* #E2E8F0 */
-  --ring: oklch(0.5413 0.2466 293.009); /* #7C3AED */
+  --border: oklch(0.9157 0.0101 212.523); /* #DCE5E7 */
+  --input: oklch(0.9157 0.0101 212.523); /* #DCE5E7 */
+  --ring: oklch(0.45 0.0771 224.283); /* #155E75 */
 
   /* Status */
-  --destructive: oklch(0.5771 0.2152 27.325); /* #DC2626 */
+  --destructive: oklch(0.5003 0.1821 29.513); /* #B42318 */
   --destructive-foreground: oklch(1 0 0); /* #FFFFFF */
-  --warning: oklch(0.6658 0.1574 58.318); /* #D97706 */
-  --warning-bg: oklch(0.9619 0.058 95.617); /* #FEF3C7 */
-  --warning-text: oklch(0.4732 0.1247 46.201); /* #92400E */
-  --success: oklch(0.6271 0.1699 149.214); /* #16A34A */
-  /* Success text on white (5.0:1); --success itself is for icons and fills only. */
-  --success-text: oklch(0.527 0.154 150.069); /* #15803D */
+  --warning: oklch(0.6264 0.1248 70.45); /* #B7791F */
+  --warning-bg: oklch(0.9607 0.0285 84.593); /* #FBF1DD */
+  --warning-text: oklch(0.4756 0.0932 76.041); /* #7A5410 */
+  --success: oklch(0.5285 0.1061 154.603); /* #2E7D4F */
+  /* Success text on white; --success itself is for icons and fills only. */
+  --success-text: oklch(0.4698 0.1018 154.516); /* #1E6B40 */
 
   /* Sidebar */
   --sidebar: oklch(1 0 0); /* #FFFFFF */
-  --sidebar-foreground: oklch(0.4455 0.0374 257.281); /* #475569 */
-  --sidebar-primary: oklch(0.4907 0.2412 292.581); /* #6D28D9 */
+  --sidebar-foreground: oklch(0.4213 0.0234 212.742); /* #3F5155 */
+  --sidebar-primary: oklch(0.45 0.0771 224.283); /* #155E75 */
   --sidebar-primary-foreground: oklch(1 0 0); /* #FFFFFF */
-  --sidebar-accent: oklch(0.9433 0.0284 294.588); /* #EDE9FE */
-  --sidebar-accent-foreground: oklch(0.432 0.2106 292.759); /* #5B21B6 */
-  --sidebar-border: oklch(0.9288 0.0126 255.508); /* #E2E8F0 */
-  --sidebar-ring: oklch(0.5413 0.2466 293.009); /* #7C3AED */
+  --sidebar-accent: oklch(0.9508 0.0124 215.824); /* #E6F1F4 */
+  --sidebar-accent-foreground: oklch(0.3815 0.065 223.218); /* #0E4A5C */
+  --sidebar-border: oklch(0.9157 0.0101 212.523); /* #DCE5E7 */
+  --sidebar-ring: oklch(0.45 0.0771 224.283); /* #155E75 */
 
-  /* Brand scale (charts and illustrations) */
-  --brand-50: oklch(0.9691 0.0161 293.756); /* #F5F3FF */
-  --brand-100: oklch(0.9433 0.0284 294.588); /* #EDE9FE */
-  --brand-300: oklch(0.8112 0.1013 293.571); /* #C4B5FD */
-  --brand-500: oklch(0.6056 0.2189 292.717); /* #8B5CF6 */
-  --brand-600: oklch(0.5413 0.2466 293.009); /* #7C3AED */
-  --brand-700: oklch(0.4907 0.2412 292.581); /* #6D28D9 */
-  --brand-800: oklch(0.432 0.2106 292.759); /* #5B21B6 */
+  /* Brand scale: petrol (gradients, charts that are not activity data, illustrations) */
+  --brand-50: oklch(0.9714 0.0079 216.624); /* #F0F7F9 */
+  --brand-100: oklch(0.9305 0.0213 215.261); /* #D9ECF1 */
+  --brand-200: oklch(0.8625 0.0404 216.421); /* #B5D9E3 */
+  --brand-300: oklch(0.7713 0.0637 218.356); /* #86BFD0 */
+  --brand-400: oklch(0.6551 0.0844 219.387); /* #4E9DB4 */
+  --brand-500: oklch(0.5577 0.0883 222.335); /* #2A7F99 */
+  --brand-600: oklch(0.5052 0.0852 222.854); /* #1B6F88 */
+  --brand-700: oklch(0.45 0.0771 224.283); /* #155E75 */
+  --brand-800: oklch(0.3815 0.065 223.218); /* #0E4A5C */
+  --brand-900: oklch(0.329 0.0553 223.751); /* #0B3B4A */
+  --brand-950: oklch(0.2855 0.0445 222.112); /* #0B2F3A */
+
+  /*
+   * Inverse tokens: dark petrol surfaces only (website hero and closing
+   * call-to-action band, auth showcase panel and auth mobile header).
+   */
+  --inverse: oklch(0.2855 0.0445 222.112); /* #0B2F3A */
+  --inverse-foreground: oklch(0.9577 0.0097 204.914); /* #EAF3F4 */
+  --inverse-muted-foreground: oklch(0.7966 0.0278 208.274); /* #A9C2C6 */
+  --inverse-highlight: oklch(0.8333 0.0593 213.91); /* #9CD3E0 */
+  --inverse-border: oklch(1 0 0 / 15%); /* #FFFFFF at 15% */
+  --inverse-cta: oklch(0.9585 0.0098 87.471); /* #F4F1EA */
+  --inverse-cta-foreground: oklch(0.2855 0.0445 222.112); /* #0B2F3A */
 
   /* Activity colors (activity data only, never buttons or navigation) */
-  --activity-productive: oklch(0.6271 0.1699 149.214); /* #16A34A */
-  --activity-productive-bg: oklch(0.9624 0.0434 156.743); /* #DCFCE7 */
-  --activity-productive-text: oklch(0.4479 0.1083 151.328); /* #166534 */
-  --activity-unproductive: oklch(0.5771 0.2152 27.325); /* #DC2626 */
-  --activity-unproductive-bg: oklch(0.9356 0.0309 17.717); /* #FEE2E2 */
-  --activity-unproductive-text: oklch(0.4437 0.1613 26.899); /* #991B1B */
-  --activity-neutral: oklch(0.6806 0.1423 75.834); /* #CA8A04 */
-  --activity-neutral-bg: oklch(0.9729 0.0693 103.193); /* #FEF9C3 */
-  --activity-neutral-text: oklch(0.4762 0.1034 61.907); /* #854D0E */
-  --activity-idle: oklch(0.7107 0.0351 256.788); /* #94A3B8 */
-  --activity-idle-bg: oklch(0.9683 0.0069 247.896); /* #F1F5F9 */
-  --activity-idle-text: oklch(0.4455 0.0374 257.281); /* #475569 */
-  --activity-break: oklch(0.6231 0.188 259.815); /* #3B82F6 */
-  --activity-break-bg: oklch(0.9319 0.0316 255.585); /* #DBEAFE */
-  --activity-break-text: oklch(0.4244 0.1809 265.638); /* #1E40AF */
+  --activity-productive: oklch(0.5285 0.1061 154.603); /* #2E7D4F */
+  --activity-productive-bg: oklch(0.9452 0.019 157.864); /* #E3F1E8 */
+  --activity-productive-text: oklch(0.4218 0.0857 154.761); /* #1E5B38 */
+  --activity-unproductive: oklch(0.5344 0.1509 26.891); /* #B4413A */
+  --activity-unproductive-bg: oklch(0.9344 0.0221 24.445); /* #F8E4E2 */
+  --activity-unproductive-text: oklch(0.4368 0.1266 27.301); /* #8A2E28 */
+  --activity-neutral: oklch(0.6698 0.1309 78.796); /* #C08A1E */
+  --activity-neutral-bg: oklch(0.9512 0.0309 86.461); /* #F8EED8 */
+  --activity-neutral-text: oklch(0.4756 0.0932 76.041); /* #7A5410 */
+  --activity-idle: oklch(0.7166 0.0143 214.385); /* #9AA6A9 */
+  --activity-idle-bg: oklch(0.9561 0.0035 219.533); /* #EEF1F2 */
+  --activity-idle-text: oklch(0.4495 0.0181 212.085); /* #4A585B */
+  --activity-break: oklch(0.5419 0.122 257.847); /* #3F6FB5 */
+  --activity-break-bg: oklch(0.9395 0.0177 253.341); /* #E3ECF7 */
+  --activity-break-text: oklch(0.4117 0.0995 258.824); /* #274A80 */
+  --activity-personal: oklch(0.7487 0.0734 255.75); /* #8FB0DC */
+  --activity-personal-bg: oklch(0.9624 0.0108 256.695); /* #EEF3FA */
+  --activity-personal-text: oklch(0.4117 0.0995 258.824); /* #274A80 */
+  --activity-offline: oklch(0.8713 0.0081 216.63); /* #CFD6D8 */
+  --activity-offline-bg: oklch(0.9806 0.0021 197.122); /* #F7F9F9 */
+  --activity-offline-text: oklch(0.4495 0.0181 212.085); /* #4A585B */
+  /*
+   * Time not classified yet (Chat 19b): Idle gray stripes on the Idle badge
+   * background, always with the label "Not classified yet".
+   */
+  --pattern-activity-unclassified: repeating-linear-gradient(
+    135deg,
+    var(--activity-idle-bg) 0 4px,
+    var(--activity-idle) 4px 5px
+  );
+  /* Statuses of the live view and reports (User Story 3.12) */
+  --activity-active: oklch(0.5285 0.1061 154.603); /* #2E7D4F */
+  --activity-active-bg: oklch(0.9452 0.019 157.864); /* #E3F1E8 */
+  --activity-active-text: oklch(0.4218 0.0857 154.761); /* #1E5B38 */
+  --activity-meeting: oklch(0.6832 0.0757 159.756); /* #6FA889 */
+  --activity-meeting-bg: oklch(0.9553 0.0125 164.797); /* #E9F3EE */
+  --activity-meeting-text: oklch(0.4218 0.0857 154.761); /* #1E5B38 */
+
+  /*
+   * Gradient tokens. Tonal only: every gradient stays inside the petrol scale
+   * or the neutrals (design-theme.md Section 12). No gradient is written in a
+   * component; components use the utilities at the end of this file.
+   */
+  --gradient-primary: linear-gradient(
+    to bottom,
+    oklch(0.5052 0.0852 222.854) /* #1B6F88 */,
+    oklch(0.45 0.0771 224.283) /* #155E75 */
+  );
+  --gradient-primary-hover: linear-gradient(
+    to bottom,
+    oklch(0.45 0.0771 224.283) /* #155E75 */,
+    oklch(0.3815 0.065 223.218) /* #0E4A5C */
+  );
+  --gradient-brand-mark: linear-gradient(
+    160deg,
+    oklch(0.5205 0.0901 226.77) /* #1E7391 */,
+    oklch(0.3815 0.065 223.218) /* #0E4A5C */
+  );
+  --gradient-inverse:
+    radial-gradient(
+      ellipse at 100% 0%,
+      oklch(0.5052 0.0852 222.854 / 50%) /* #1B6F88 at 50% (keeps text contrast AA, Section 8) */,
+      transparent 60%
+    ),
+    linear-gradient(
+      to bottom,
+      oklch(0.3327 0.0537 222.517) /* #0E3C4A */,
+      oklch(0.2526 0.0381 225.039) /* #0A2630 */
+    );
+  --gradient-wash:
+    radial-gradient(
+      ellipse at 100% 0%,
+      oklch(0.9305 0.0213 215.261) /* #D9ECF1 */,
+      transparent 60%
+    ),
+    radial-gradient(ellipse at 0% 50%, oklch(0.943 0.0123 178.012) /* #E4EFEC */, transparent 70%);
+
+  /* Signature time grid: vertical 1px lines every 28px. */
+  --pattern-time-grid: linear-gradient(
+    to right,
+    oklch(0.45 0.0771 224.283 / 5%) /* #155E75 at 5% */ 1px,
+    transparent 1px
+  );
+  --pattern-time-grid-inverse: linear-gradient(
+    to right,
+    oklch(1 0 0 / 4%) /* #FFFFFF at 4% */ 1px,
+    transparent 1px
+  );
+  --pattern-time-grid-size: 28px;
 
   /* Shape: 8px for buttons, inputs and cards; 6px for small items */
   --radius: 0.5rem;
@@ -130,11 +220,23 @@
 
   --color-brand-50: var(--brand-50);
   --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
   --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
   --color-brand-500: var(--brand-500);
   --color-brand-600: var(--brand-600);
   --color-brand-700: var(--brand-700);
   --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+  --color-brand-950: var(--brand-950);
+
+  --color-inverse: var(--inverse);
+  --color-inverse-foreground: var(--inverse-foreground);
+  --color-inverse-muted-foreground: var(--inverse-muted-foreground);
+  --color-inverse-highlight: var(--inverse-highlight);
+  --color-inverse-border: var(--inverse-border);
+  --color-inverse-cta: var(--inverse-cta);
+  --color-inverse-cta-foreground: var(--inverse-cta-foreground);
 
   --color-activity-productive: var(--activity-productive);
   --color-activity-productive-bg: var(--activity-productive-bg);
@@ -151,12 +253,74 @@
   --color-activity-break: var(--activity-break);
   --color-activity-break-bg: var(--activity-break-bg);
   --color-activity-break-text: var(--activity-break-text);
+  --color-activity-personal: var(--activity-personal);
+  --color-activity-personal-bg: var(--activity-personal-bg);
+  --color-activity-personal-text: var(--activity-personal-text);
+  --color-activity-offline: var(--activity-offline);
+  --color-activity-offline-bg: var(--activity-offline-bg);
+  --color-activity-offline-text: var(--activity-offline-text);
+  --color-activity-active: var(--activity-active);
+  --color-activity-active-bg: var(--activity-active-bg);
+  --color-activity-active-text: var(--activity-active-text);
+  --color-activity-meeting: var(--activity-meeting);
+  --color-activity-meeting-bg: var(--activity-meeting-bg);
+  --color-activity-meeting-text: var(--activity-meeting-text);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
   --radius-2xl: calc(var(--radius) + 8px);
+}
+
+/*
+ * Shadow tokens (design-theme.md Section 3). Defined in the theme so Tailwind
+ * creates the utilities shadow-raised, shadow-button and shadow-inverse-card.
+ * Always neutral or petrol tinted, never a colored glow.
+ */
+@theme {
+  --shadow-raised: 0 12px 30px -14px oklch(0.3815 0.065 223.218 / 25%); /* #0E4A5C at 25% */
+  --shadow-button:
+    0 6px 14px -6px oklch(0.2182 0.0156 218.245 / 35%) /* #121C1F at 35% */,
+    inset 0 1px 0 oklch(1 0 0 / 20%); /* white inset highlight at 20% */
+  --shadow-inverse-card: 0 18px 40px -16px oklch(0 0 0 / 50%); /* black at 50% */
+}
+
+/* Gradient and pattern utilities. They only reference the tokens above. */
+@utility bg-primary-gradient {
+  background-image: var(--gradient-primary);
+}
+
+@utility bg-primary-gradient-hover {
+  background-image: var(--gradient-primary-hover);
+}
+
+@utility bg-brand-mark {
+  background-image: var(--gradient-brand-mark);
+}
+
+@utility bg-inverse-gradient {
+  background-color: var(--inverse);
+  background-image: var(--gradient-inverse);
+}
+
+@utility bg-wash {
+  background-image: var(--gradient-wash);
+}
+
+@utility bg-activity-unclassified {
+  background-color: var(--activity-idle-bg);
+  background-image: var(--pattern-activity-unclassified);
+}
+
+@utility bg-time-grid {
+  background-image: var(--pattern-time-grid);
+  background-size: var(--pattern-time-grid-size) 100%;
+}
+
+@utility bg-time-grid-inverse {
+  background-image: var(--pattern-time-grid-inverse);
+  background-size: var(--pattern-time-grid-size) 100%;
 }
 
 @layer base {

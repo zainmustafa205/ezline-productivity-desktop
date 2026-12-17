@@ -15,14 +15,15 @@ describe('tray status icon', () => {
   })
 
   it('fills the center with the state color and leaves the corners transparent', () => {
-    const png = drawStatusIconPng(16, TRAY_STATE_COLORS.PAUSED)
+    const paused = TRAY_STATE_COLORS.PAUSED
+    const png = drawStatusIconPng(16, paused)
     const dataLength = png.readUInt32BE(33)
     const pixels = inflateSync(png.subarray(41, 41 + dataLength))
     const pixel = (x: number, y: number): number[] => {
       const offset = y * (16 * 4 + 1) + 1 + x * 4
       return [...pixels.subarray(offset, offset + 4)]
     }
-    expect(pixel(8, 8)).toEqual([0xdc, 0x26, 0x26, 255])
+    expect(pixel(8, 8)).toEqual([paused.red, paused.green, paused.blue, 255])
     expect(pixel(0, 0)[3]).toBe(0)
   })
 })
