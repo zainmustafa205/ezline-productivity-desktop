@@ -43,7 +43,7 @@ A workspace the user is not a member of answers `403` "You are not a member of t
 - Refresh tokens are single use. Using an old one again ends every session of that user (`401` for the newest token too).
 - `GET /workspaces/:id/me/schedule` sends an `ETag`; the same value in `If-None-Match` answers `304` without a body. Changing the preset changes the version.
 - While maintenance is on, `/workspaces/me`, the installation report, the schedule and the sync answer `503` `MAINTENANCE_MODE` with `Retry-After`. Health, platform status, login, refresh and logout keep working.
-- While `ACTIVITY_SYNC` is off, the sync answers `503` `FEATURE_DISABLED` with `Retry-After: 300` (the planned backend behaviour).
+- While `ACTIVITY_SYNC` is off, the sync answers `503` `FEATURE_DISABLED` with `Retry-After: 300`, as the backend does.
 - The sync accepts gzip bodies (`Content-Encoding: gzip`), at most 1000 entries and 5 MB after decompression (`413` above). It checks `DUPLICATE_IN_BATCH`, `INVALID_TIME_RANGE`, `FUTURE_TIMESTAMP` (more than 5 minutes ahead), `INVALID_DOMAIN`, `MULTIPLE_OPEN_ENTRIES` and `CONFLICTING_ENTRY`. Any other reject code can be forced (see below). A running entry sent again is a duplicate; sent again with `endTime` it is updated.
 - Rate limits are not simulated; use an injected `429` instead.
 
